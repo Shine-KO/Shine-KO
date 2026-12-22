@@ -1,24 +1,24 @@
 <!-- Replace everything in [BRACKETS] and every YOUR_ value, then delete these comments. -->
  
-# [Your Name]
+# David J Valdiva
  
-**[Target role, e.g. Junior Software Developer]** · [City / Remote] · Open to [internships / full-time roles]
+**Gameplay Programmer / Gameplay Systems Programmer / AI Programmer** · City/Remote · Open to Full-Time Roles (including Internships; expected Graduation Date 5/27)
  
-[LinkedIn](https://linkedin.com/in/YOUR_LINKEDIN) · [Email](mailto:YOUR_EMAIL) · [Portfolio](https://YOUR_PORTFOLIO_URL)
+[LinkedIn](https://linkedin.com/in/YOUR_LINKEDIN) · [Email](mailto:agkewlbeanz@gmail.com) · [Portfolio](https://YOUR_PORTFOLIO_URL)
  
 ## About me
  
-I'm a [degree / bootcamp / self-taught] student focused on [area, e.g. web development]. I enjoy [type of problem], and I recently [concrete achievement].
+I'm a student about to complete my Bachelor of Science in Video Game Programming and Development, focused on Programming within Unreal or Unity Engine. I enjoy [type of problem], and I recently [concrete achievement].
  
 - Building: [current project]
-- Learning: [skill or technology]
+- Learning: Unreal Engine, Unity Engine, C++, C#
 - Ask me about: [topic]
  
 ## Tech stack
  
 <!-- Keep only what you could discuss in an interview. -->
  
-- **Languages:** Python, JavaScript, HTML
+- **Languages:** C++, C#
 - **Frameworks and tools:** React, Node.js, Git
  
 ## Featured projects
@@ -35,12 +35,11 @@ I'm a [degree / bootcamp / self-taught] student focused on [area, e.g. web devel
 - **My contribution:** [your part]
 - **Result:** [outcome]
  
-## Education and certifications
+## Education
  
-- **[Program]**, [School] · [Expected graduation]
-- **[Certification]**, [Issuer] · [Year]
+- **Bachelor of Science in Video Game Programming and Development**, Southern New Hampshire University · May 2027
  
 ## Let's connect
  
-I'm looking for [role type] where I can [what you want to contribute]. The best way to reach me is [email / LinkedIn].
+I'm looking for a Gameplay Programmer position where I can continue to contribute to the Video Game Industry, focusing on programming skills that I have attained through my projects and classwork. The best way to reach me is agkewlbeanz@gmail.com.
  
